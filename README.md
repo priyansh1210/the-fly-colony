@@ -72,3 +72,9 @@ src/flycolony/  config, registry, hardware, connectome, brain, console (later: b
 tests/          unit, validation, emergence, invariants, perf
 tools/          lint.py (static checks), gen_iomap.py, gen_flyvis_params.py, reference_brian2.py
 ```
+
+## License
+
+The code is released under the [MIT License](LICENSE). Datasets, and the parameters and tables derived from them, keep
+their own licenses, listed in [`data/LICENSES.md`](data/LICENSES.md). For example,
+[`config/senses/door_tuning.yaml`](config/senses/door_tuning.yaml) is CC BY-SA 4.0.

@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "A colony of connectome-driven fruit flies observed by a hidden Watcher."
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
-license = { text = "Proprietary (non-commercial project; see data/LICENSES.md for dataset terms)" }
+license = { text = "MIT" }
 dependencies = [
     "numpy>=2.0",
     "polars>=1.20",
